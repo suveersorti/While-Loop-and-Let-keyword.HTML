@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>JavaScript While Loop</h2>
+    <p id="number"></p>
+    <script>
+         var a = 8;// value of "i" is -4 //
+            {
+                let i = 0;//value of "a" is 2 inside the block.
+            }
+            //value of"i" outside the block is -4 not 0//
+        var text = "";
+        var i = -4;
+        while (i < 10) {
+            text += "<br> The number is " + i;
+            i++;
+        }
+
+        document.getElementById("number").innerHTML = text;
+    </script>
+</body>
+</html>
